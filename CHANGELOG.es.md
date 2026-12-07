@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) · **Español**
 
+## v1.6.2
+
+- **Sin Visual C++ Redistributable**: el runtime de C se enlaza ahora de forma estática en el ejecutable (`.cargo/config.toml`), así que ya no depende de `VCRUNTIME140.dll` y funciona en equipos sin el Microsoft Visual C++ 2015+ Redistributable.
+
 ## v1.6.1
 
 - **Radio y panel multimedia**: al detener la emisora desde la ventana de radio, el panel multimedia se cierra (antes podía quedarse con la sesión ya detenida). En pausa desde el panel multimedia sigue abierto para poder reanudar, pero si pasa 1 minuto sin reanudar la emisora se cierra y el panel se oculta.

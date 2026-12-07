@@ -2,6 +2,10 @@
 
 **English** · [Español](CHANGELOG.es.md)
 
+## v1.6.2
+
+- **No Visual C++ Redistributable needed**: the C runtime is now linked statically into the executable (`.cargo/config.toml`), so it no longer depends on `VCRUNTIME140.dll` and runs on systems without the Microsoft Visual C++ 2015+ Redistributable.
+
 ## v1.6.1
 
 - **Radio and media panel**: stopping the station from the radio flyout now closes the media panel (it could stay up showing the stopped session). Paused from the media panel it stays open so it can be resumed, but after 1 minute without resuming the station is closed and the panel hides.

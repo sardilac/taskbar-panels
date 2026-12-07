@@ -54,7 +54,7 @@ no se ve (juegos o videos a pantalla completa, barra auto-ocultada).
 
 ## Requisitos
 
-- Windows 11 x64 (Windows 10 puede funcionar, sin garantías).
+- Windows 11 x64 (Windows 10 puede funcionar, sin garantías). No necesita el Visual C++ Redistributable.
 - Permisos de administrador para instalar: el programa corre con privilegios elevados (tarea
   programada) porque los sensores de temperatura y PresentMon lo necesitan.
 

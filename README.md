@@ -55,7 +55,7 @@ Panels hide whenever the taskbar is not visible (full-screen games or videos, au
 
 ## Requirements
 
-- Windows 11 x64 (Windows 10 may work, no guarantees).
+- Windows 11 x64 (Windows 10 may work, no guarantees). No Visual C++ Redistributable is needed.
 - Administrator rights to install: the program runs elevated (scheduled task) because the
   temperature sensors and PresentMon require it.
 
